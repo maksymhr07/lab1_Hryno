@@ -2,5 +2,5 @@
 using namespace std;
 int main() {
     int a, b;
-    cout << "Calculator v1.0" << endl;
+    cout << "Calculator v2.0 (Subtree Edition)" << endl;
 }
